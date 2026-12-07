@@ -1,0 +1,12 @@
+google-genai>=2.20.0
+chromadb>=1.5.0
+streamlit>=1.40.0
+pandas>=2.2.0
+pydantic>=2.10.0
+pydantic-settings>=2.7.0
+python-dotenv>=1.0.0
+pypdf>=5.0.0
+fpdf2>=2.8.0
+pytest>=8.0.0
+ragas>=0.2.0
+datasets>=2.14.0

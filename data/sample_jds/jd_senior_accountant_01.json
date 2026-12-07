@@ -1,0 +1,36 @@
+{
+  "job_id": "jd_senior_accountant_01",
+  "title": "Senior Accountant",
+  "company": "TechFlow Solutions Inc.",
+  "domain": "Finance",
+  "location": "San Francisco, CA (Hybrid)",
+  "employment_type": "Full-time",
+  "salary_range": "$75,000 - $95,000",
+  "experience_required_min": 3.0,
+  "experience_required_max": 5.0,
+  "required_skills": [
+    "Financial Reporting",
+    "GAAP",
+    "Tax Preparation",
+    "Accounts Payable",
+    "Accounts Receivable",
+    "Bank Reconciliation",
+    "Excel",
+    "QuickBooks"
+  ],
+  "preferred_skills": [
+    "CPA",
+    "SAP",
+    "Oracle",
+    "Variance Analysis",
+    "Financial Modeling"
+  ],
+  "responsibilities": [
+    "Prepare and review monthly, quarterly, and annual financial statements",
+    "Manage month-end and year-end closing processes",
+    "Prepare journal entries and perform account reconciliations",
+    "Ensure GAAP compliance and collaborate with external auditors",
+    "Process payroll and assist with budget variance analysis"
+  ],
+  "description_text": "SENIOR ACCOUNTANT POSITION\nCompany: TechFlow Solutions Inc. Location: San Francisco, CA (Hybrid - 3 days in office)\nSalary Range: $75,000 - $95,000. Experience Required: 3-5 years.\nWe are seeking a highly skilled Senior Accountant to join our dynamic finance team.\nResponsibilities: Prepare and review financial statements, manage month-end and year-end closing,\nperform bank reconciliations, ensure GAAP compliance, prepare tax returns, and assist with financial modeling.\nRequired Skills: Bachelor's in Accounting/Finance, 3-5 years experience, GAAP knowledge, advanced Excel,\nQuickBooks, tax preparation, general ledger, accounts payable and receivable."
+}

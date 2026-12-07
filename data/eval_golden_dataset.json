@@ -1,0 +1,101 @@
+[
+  {
+    "sample_id": "golden_senior_accountant_01",
+    "job_id": "jd_senior_accountant_01",
+    "job_title": "Senior Accountant",
+    "domain": "Finance",
+    "query_text": "SENIOR ACCOUNTANT POSITION. We are seeking a highly skilled Senior Accountant to join our finance team. Responsibilities: Prepare and review financial statements, manage month-end and year-end closing, perform bank reconciliations, ensure GAAP compliance, prepare tax returns, and assist with financial modeling. Required Skills: Bachelor's in Accounting/Finance, 3-5 years experience, GAAP knowledge, advanced Excel, QuickBooks, tax preparation, general ledger, accounts payable and receivable.",
+    "expected_candidate_ids": [
+      "cand_stephanie_young",
+      "cand_david_sanchez",
+      "cand_andrew_green"
+    ],
+    "reference_contexts": [
+      "Over 6 years of progressive accounting and financial analysis experience exceeding the 3-5 years requirement. Strong hands-on experience with month-end closing, general ledger, tax preparation, and bank reconciliations.",
+      "Holds Master of Business Administration and Chartered Accountant / Enrolled Agent certifications. Demonstrated ability to drive process improvements and manage financial reporting under GAAP."
+    ],
+    "reference_ground_truth": "Candidate Stephanie Young is a Strong Match. She holds over 6 years of progressive accounting experience in financial statement preparation, general ledger, and GAAP compliance, well exceeding the 3-5 years required. Her professional certifications and demonstrated expertise in month-end reconciliations make her an outstanding fit."
+  },
+  {
+    "sample_id": "golden_financial_analyst_02",
+    "job_id": "jd_financial_analyst_02",
+    "job_title": "Corporate Financial Analyst",
+    "domain": "Finance",
+    "query_text": "Looking for a Corporate Financial Analyst with 2-4 years experience in financial modeling, variance analysis, forecasting, budgeting, and dashboard reporting in Excel and ERP systems. Must be able to support executive decision-making and cross-functional financial reviews.",
+    "expected_candidate_ids": [
+      "cand_brian_carter",
+      "cand_ashley_phillips",
+      "cand_angela_lewis"
+    ],
+    "reference_contexts": [
+      "Extensive background in financial forecasting, financial modeling, variance analysis, and budget management. Proficient in advanced Excel and corporate reporting.",
+      "Hands-on experience in financial statement analysis, KPI tracking, and cross-functional stakeholder reporting."
+    ],
+    "reference_ground_truth": "Candidate Brian Carter is a Strong Match. He demonstrates dedicated expertise in financial modeling, forecasting, variance analysis, and strategic budgeting with over 4 years of experience, aligning with corporate analysis needs."
+  },
+  {
+    "sample_id": "golden_tax_specialist_03",
+    "job_id": "jd_tax_specialist_03",
+    "job_title": "Tax & Audit Associate",
+    "domain": "Finance",
+    "query_text": "Seeking a Tax & Audit Associate with strong background in corporate tax returns, internal audits, cost accounting, accounts payable, accounts receivable, and compliance with statutory GAAP standards.",
+    "expected_candidate_ids": [
+      "cand_brenda_rivera",
+      "cand_thomas_martin",
+      "cand_anthony_walker"
+    ],
+    "reference_contexts": [
+      "Demonstrated hands-on experience in tax preparation, cost accounting, accounts payable, and auditing procedures.",
+      "Proven record in ensuring statutory tax compliance, maintaining audit trails, and executing rigorous general ledger reviews."
+    ],
+    "reference_ground_truth": "Candidate Brenda Rivera is a Strong Match with proven background in cost accounting, tax preparation, and audit reconciliation, meeting all core compliance criteria."
+  },
+  {
+    "sample_id": "golden_risk_compliance_04",
+    "job_id": "jd_risk_compliance_04",
+    "job_title": "Internal Controls & Compliance Officer",
+    "domain": "Finance",
+    "query_text": "Urgent opening for an Internal Controls & Compliance Officer to evaluate audit procedures, general ledger risk points, bank reconciliation controls, and corporate accounting governance.",
+    "expected_candidate_ids": [
+      "cand_david_sanchez",
+      "cand_matthew_mitchell",
+      "cand_michael_clark"
+    ],
+    "reference_contexts": [
+      "Specialized in internal controls, general ledger review, bank reconciliation risk assessments, and compliance verification.",
+      "Collaborates with leadership to strengthen financial integrity and audit preparedness across accounting operations."
+    ],
+    "reference_ground_truth": "Candidate David Sanchez offers extensive experience in financial controls, auditing, and ledger verification, providing reliable oversight for governance and risk mitigation."
+  },
+  {
+    "sample_id": "golden_ml_engineer_05",
+    "job_id": "jd_ml_engineer_02",
+    "job_title": "Senior Machine Learning Engineer",
+    "domain": "Tech",
+    "query_text": "Apex Neural Labs is hiring a Senior ML Engineer with 4-8 years experience in Python, PyTorch, LLMs, RAG, Vector Databases (ChromaDB), Docker, FastAPI, and scalable machine learning microservices.",
+    "expected_candidate_ids": [
+      "cand_alex_chen",
+      "cand_sarah_jenkins"
+    ],
+    "reference_contexts": [
+      "Senior Machine Learning Engineer with 6+ years experience building retrieval-augmented generation (RAG) systems, vector database indexing, PyTorch deep learning pipelines, and deploying containerized FastAPI microservices.",
+      "Deep expertise in transformer models, vector similarity search, embeddings optimization, and high-throughput production ML deployment."
+    ],
+    "reference_ground_truth": "Candidate Alex Chen is a Strong Match with 6+ years specializing in RAG architectures, PyTorch, vector databases, and production microservice deployment in Python and Docker."
+  },
+  {
+    "sample_id": "golden_clinical_analyst_06",
+    "job_id": "jd_clinical_analyst_03",
+    "job_title": "Clinical Healthcare Data Analyst",
+    "domain": "Healthcare",
+    "query_text": "Seeking a Clinical Healthcare Data Analyst with 3-6 years experience analyzing electronic health records (EHR/EMR), patient outcome metrics, HIPAA compliance, healthcare informatics, and SQL/Python medical data reporting.",
+    "expected_candidate_ids": [
+      "cand_dr_elena_rostova"
+    ],
+    "reference_contexts": [
+      "Over 5 years of healthcare informatics and clinical data analysis experience across hospital systems. Expert in EHR/EMR patient analytics, HIPAA regulatory standards, and clinical quality metric reporting.",
+      "Strong proficiency in SQL, healthcare outcome modeling, clinical trial data tracking, and hospital workflow optimization."
+    ],
+    "reference_ground_truth": "Candidate Dr. Elena Rostova is a Strong Match, possessing over 5 years of dedicated clinical informatics and EHR data experience with strict adherence to HIPAA standards and clinical analytics."
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "job_id": "jd_ml_engineer_02",
+  "title": "Senior Machine Learning Engineer",
+  "company": "Apex Neural Labs",
+  "domain": "Tech",
+  "location": "Remote / New York, NY",
+  "employment_type": "Full-time",
+  "salary_range": "$145,000 - $185,000",
+  "experience_required_min": 4.0,
+  "experience_required_max": 8.0,
+  "required_skills": [
+    "Python",
+    "PyTorch",
+    "LLMs",
+    "RAG",
+    "Vector Databases",
+    "ChromaDB",
+    "Docker",
+    "FastAPI",
+    "Machine Learning"
+  ],
+  "preferred_skills": [
+    "Kubernetes",
+    "AWS",
+    "NLP",
+    "Fine-tuning",
+    "CI/CD",
+    "Deep Learning"
+  ],
+  "responsibilities": [
+    "Architect and deploy production-grade Retrieval-Augmented Generation (RAG) pipelines",
+    "Optimize vector database retrieval, embeddings, and context-window reranking",
+    "Build scalable microservices and APIs with FastAPI, Docker, and Kubernetes",
+    "Evaluate model performance, latency, and token efficiency for enterprise LLM systems"
+  ],
+  "description_text": "SENIOR MACHINE LEARNING ENGINEER (RAG & LLMS)\nCompany: Apex Neural Labs. Location: Remote / New York, NY. Experience: 4-8 years.\nWe are building state-of-the-art enterprise generative AI solutions.\nResponsibilities: Design and implement high-performance RAG pipelines, fine-tune transformer models,\ndeploy low-latency inference services with FastAPI and Docker, and optimize semantic search across vector stores.\nRequired Skills: Python, PyTorch, Large Language Models (LLMs), RAG architectures, Vector Databases (ChromaDB),\nREST APIs, Git, and cloud infrastructure."
+}

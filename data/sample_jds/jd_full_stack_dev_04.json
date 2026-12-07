@@ -1,0 +1,35 @@
+{
+  "job_id": "jd_full_stack_dev_04",
+  "title": "Full Stack Software Engineer",
+  "company": "CloudMatrix Systems",
+  "domain": "Tech",
+  "location": "Austin, TX (Hybrid)",
+  "employment_type": "Full-time",
+  "salary_range": "$110,000 - $140,000",
+  "experience_required_min": 3.0,
+  "experience_required_max": 6.0,
+  "required_skills": [
+    "Python",
+    "TypeScript",
+    "React",
+    "Node.js",
+    "PostgreSQL",
+    "REST APIs",
+    "Docker",
+    "Git"
+  ],
+  "preferred_skills": [
+    "GraphQL",
+    "Redis",
+    "AWS",
+    "CI/CD",
+    "Tailwind CSS"
+  ],
+  "responsibilities": [
+    "Design and build scalable full-stack web applications and microservices",
+    "Develop modern, reactive user interfaces in React and TypeScript",
+    "Build robust RESTful backend APIs with Python and Node.js",
+    "Manage relational databases, schema migrations, and CI/CD pipelines"
+  ],
+  "description_text": "FULL STACK SOFTWARE ENGINEER\nCompany: CloudMatrix Systems. Location: Austin, TX. Experience: 3-6 years.\nWe are looking for a versatile Full Stack Developer to build cloud-native applications.\nResponsibilities: Implement responsive front-ends with React and TypeScript, build scalable back-end services\nin Python/Node.js, write SQL queries in PostgreSQL, and maintain containerized CI/CD deployments.\nRequirements: Strong proficiency in React, TypeScript, Python, REST APIs, PostgreSQL, Docker, and Git."
+}

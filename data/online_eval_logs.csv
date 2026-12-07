@@ -1,0 +1,11 @@
+eval_id,timestamp,query_title,candidate_id,candidate_name,faithfulness,answer_relevancy,quality_label,latency_ms,recruiter_rating,recruiter_feedback
+eval_a2136581,2026-12-07 11:15:54,Senior Machine Learning Engineer,cand_nicole_anderson,Nicole Anderson,0.662,0.6,Borderline,0.1,,
+eval_bec07e34,2026-12-07 11:15:54,Senior Machine Learning Engineer,cand_brian_carter,Brian Carter,0.664,0.6,Borderline,0.1,,
+eval_10eb4572,2026-12-07 11:15:54,Senior Machine Learning Engineer,cand_david_sanchez,David Sanchez,0.698,0.6,Borderline,0.1,,
+eval_8523963b,2026-12-07 11:15:55,Senior Machine Learning Engineer,cand_emily_green,Emily Green,0.65,0.6,Borderline,0.0,,
+eval_0c94f53d,2026-12-07 11:15:55,Senior Machine Learning Engineer,cand_michael_clark,Michael Clark,0.65,0.6,Borderline,0.1,,
+eval_53cd94fb,2026-12-07 11:16:32,Senior Accountant,cand_stephanie_young,Stephanie Young,0.761,0.6,Borderline,0.1,,
+eval_05f99893,2026-12-07 11:16:32,Senior Accountant,cand_george_diaz,George Diaz,0.9,0.6,Good Fit,0.1,,
+eval_b312d17e,2026-12-07 11:16:32,Senior Accountant,cand_mark_williams,Mark Williams,0.757,0.6,Borderline,0.1,,
+eval_cccb9fe9,2026-12-07 11:16:32,Senior Accountant,cand_lisa_turner,Lisa Turner,0.666,0.6,Borderline,0.0,,
+eval_915f4a6a,2026-12-07 11:16:32,Senior Accountant,cand_nicole_anderson,Nicole Anderson,0.664,0.6,Borderline,0.2,,
